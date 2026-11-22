@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-11-21",
+  "last_date": "2026-11-22",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -15,11 +15,21 @@
     "2mSKquutBhs",
     "us-Avc9p4xQ",
     "FDmzU5oZSUU",
-    "PWIz1YuLiRg"
+    "PWIz1YuLiRg",
+    "W6YAogb0OYc"
   ],
-  "sub_event_idx": 3,
-  "my_stock_idx": 5,
+  "sub_event_idx": 4,
+  "my_stock_idx": 1,
   "history": [
+    {
+      "study_date": "2026-11-22",
+      "video_id": "W6YAogb0OYc",
+      "video_title": "(엔비디아) 지금 담을때 vs 관망할 때?",
+      "video_date": "2026-11-22",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "MU",
+      "my_stock_ticker": "TSLA"
+    },
     {
       "study_date": "2026-11-21",
       "video_id": "PWIz1YuLiRg",

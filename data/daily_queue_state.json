@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-11-23",
+  "last_date": "2026-11-24",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -17,11 +17,21 @@
     "FDmzU5oZSUU",
     "PWIz1YuLiRg",
     "W6YAogb0OYc",
-    "C2L3gUBS4d0"
+    "C2L3gUBS4d0",
+    "bXjmd8pQNrU"
   ],
-  "sub_event_idx": 1,
-  "my_stock_idx": 2,
+  "sub_event_idx": 2,
+  "my_stock_idx": 3,
   "history": [
+    {
+      "study_date": "2026-11-24",
+      "video_id": "bXjmd8pQNrU",
+      "video_title": "(아이온큐) 양자보안이 세상을 지배하는 이유는?",
+      "video_date": "2026-11-23",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "ORCL",
+      "my_stock_ticker": "HOOD"
+    },
     {
       "study_date": "2026-11-23",
       "video_id": "C2L3gUBS4d0",

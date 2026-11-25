@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-11-24",
+  "last_date": "2026-11-25",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -18,11 +18,21 @@
     "PWIz1YuLiRg",
     "W6YAogb0OYc",
     "C2L3gUBS4d0",
-    "bXjmd8pQNrU"
+    "bXjmd8pQNrU",
+    "MtZX17auDTU"
   ],
-  "sub_event_idx": 2,
-  "my_stock_idx": 3,
+  "sub_event_idx": 3,
+  "my_stock_idx": 4,
   "history": [
+    {
+      "study_date": "2026-11-25",
+      "video_id": "MtZX17auDTU",
+      "video_title": "(반도체) 과연 지금이 바닥인가?",
+      "video_date": "2026-11-24",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "GE",
+      "my_stock_ticker": "JOBY"
+    },
     {
       "study_date": "2026-11-24",
       "video_id": "bXjmd8pQNrU",

@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-11-25",
+  "last_date": "2026-11-26",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -19,11 +19,21 @@
     "W6YAogb0OYc",
     "C2L3gUBS4d0",
     "bXjmd8pQNrU",
-    "MtZX17auDTU"
+    "MtZX17auDTU",
+    "ENDKIPsHWsI"
   ],
-  "sub_event_idx": 3,
-  "my_stock_idx": 4,
+  "sub_event_idx": 4,
+  "my_stock_idx": 5,
   "history": [
+    {
+      "study_date": "2026-11-26",
+      "video_id": "ENDKIPsHWsI",
+      "video_title": "(시황분석) 와튼교수 제레미 시갈은 \"바닥확인\" 했다고 말한다!!!",
+      "video_date": "2026-11-26",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "MU",
+      "my_stock_ticker": "SATL"
+    },
     {
       "study_date": "2026-11-25",
       "video_id": "MtZX17auDTU",

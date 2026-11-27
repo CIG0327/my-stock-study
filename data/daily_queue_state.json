@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-11-26",
+  "last_date": "2026-11-27",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -20,11 +20,21 @@
     "C2L3gUBS4d0",
     "bXjmd8pQNrU",
     "MtZX17auDTU",
-    "ENDKIPsHWsI"
+    "ENDKIPsHWsI",
+    "l1uRysAlTQE"
   ],
-  "sub_event_idx": 4,
-  "my_stock_idx": 5,
+  "sub_event_idx": 1,
+  "my_stock_idx": 1,
   "history": [
+    {
+      "study_date": "2026-11-27",
+      "video_id": "l1uRysAlTQE",
+      "video_title": "( 아이온큐) 지금이 매수적기인가?",
+      "video_date": "2026-11-26",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "PLTR",
+      "my_stock_ticker": "TSLA"
+    },
     {
       "study_date": "2026-11-26",
       "video_id": "ENDKIPsHWsI",

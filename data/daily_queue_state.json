@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-11-28",
+  "last_date": "2026-11-29",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -22,11 +22,21 @@
     "MtZX17auDTU",
     "ENDKIPsHWsI",
     "l1uRysAlTQE",
-    "oHBz_E3GvR4"
+    "oHBz_E3GvR4",
+    "4YE_fLnhB_k"
   ],
-  "sub_event_idx": 2,
-  "my_stock_idx": 2,
+  "sub_event_idx": 3,
+  "my_stock_idx": 3,
   "history": [
+    {
+      "study_date": "2026-11-29",
+      "video_id": "4YE_fLnhB_k",
+      "video_title": "(관심종목) 좋은 종목들을 찿는 방법은?",
+      "video_date": "2026-11-29",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "GE",
+      "my_stock_ticker": "HOOD"
+    },
     {
       "study_date": "2026-11-28",
       "video_id": "oHBz_E3GvR4",

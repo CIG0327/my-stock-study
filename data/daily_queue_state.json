@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-02",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -25,11 +25,21 @@
     "oHBz_E3GvR4",
     "4YE_fLnhB_k",
     "Lp1TOJn-Kk0",
-    "H-UOWEgCBV0"
+    "H-UOWEgCBV0",
+    "6OMc6BcpBz4"
   ],
-  "sub_event_idx": 1,
-  "my_stock_idx": 5,
+  "sub_event_idx": 2,
+  "my_stock_idx": 1,
   "history": [
+    {
+      "study_date": "2026-12-02",
+      "video_id": "6OMc6BcpBz4",
+      "video_title": "(마이크론) UBS컨퍼런스 콜에서 밝힌내용은?",
+      "video_date": "2026-12-02",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "ORCL",
+      "my_stock_ticker": "TSLA"
+    },
     {
       "study_date": "2026-12-01",
       "video_id": "H-UOWEgCBV0",

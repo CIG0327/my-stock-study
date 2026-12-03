@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -26,11 +26,21 @@
     "4YE_fLnhB_k",
     "Lp1TOJn-Kk0",
     "H-UOWEgCBV0",
-    "6OMc6BcpBz4"
+    "6OMc6BcpBz4",
+    "q0v9RqNf8dw"
   ],
-  "sub_event_idx": 2,
-  "my_stock_idx": 1,
+  "sub_event_idx": 3,
+  "my_stock_idx": 2,
   "history": [
+    {
+      "study_date": "2026-12-03",
+      "video_id": "q0v9RqNf8dw",
+      "video_title": "(네오클라우드) 네오 3사,과연 상승의 미래를 위해서 기다려야 하는 시간은?",
+      "video_date": "2026-12-03",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "GE",
+      "my_stock_ticker": "IONQ"
+    },
     {
       "study_date": "2026-12-02",
       "video_id": "6OMc6BcpBz4",

@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-03",
+  "last_date": "2026-12-04",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -27,11 +27,21 @@
     "Lp1TOJn-Kk0",
     "H-UOWEgCBV0",
     "6OMc6BcpBz4",
-    "q0v9RqNf8dw"
+    "q0v9RqNf8dw",
+    "oq9-vrZpcCc"
   ],
-  "sub_event_idx": 3,
-  "my_stock_idx": 2,
+  "sub_event_idx": 4,
+  "my_stock_idx": 3,
   "history": [
+    {
+      "study_date": "2026-12-04",
+      "video_id": "oq9-vrZpcCc",
+      "video_title": "(아이온큐,실스큐) 현재 시점에서 아이온큐,실스큐 매매는 어떻게 하나?",
+      "video_date": "2026-12-04",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "MU",
+      "my_stock_ticker": "HOOD"
+    },
     {
       "study_date": "2026-12-03",
       "video_id": "q0v9RqNf8dw",

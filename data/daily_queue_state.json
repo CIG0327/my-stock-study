@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-05",
+  "last_date": "2026-12-06",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -29,11 +29,21 @@
     "6OMc6BcpBz4",
     "q0v9RqNf8dw",
     "oq9-vrZpcCc",
-    "TCH7rbjjY2s"
+    "TCH7rbjjY2s",
+    "RCY_nJzC-nk"
   ],
-  "sub_event_idx": 1,
-  "my_stock_idx": 4,
+  "sub_event_idx": 2,
+  "my_stock_idx": 5,
   "history": [
+    {
+      "study_date": "2026-12-06",
+      "video_id": "RCY_nJzC-nk",
+      "video_title": "(비트코인) 하락의 찐 이유는?그렇다면 대응은?",
+      "video_date": "2026-12-05",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "ORCL",
+      "my_stock_ticker": "SATL"
+    },
     {
       "study_date": "2026-12-05",
       "video_id": "TCH7rbjjY2s",

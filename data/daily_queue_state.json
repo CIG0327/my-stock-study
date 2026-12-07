@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-06",
+  "last_date": "2026-12-07",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -30,11 +30,21 @@
     "q0v9RqNf8dw",
     "oq9-vrZpcCc",
     "TCH7rbjjY2s",
-    "RCY_nJzC-nk"
+    "RCY_nJzC-nk",
+    "SgkRrQ0LL1o"
   ],
-  "sub_event_idx": 2,
-  "my_stock_idx": 5,
+  "sub_event_idx": 3,
+  "my_stock_idx": 1,
   "history": [
+    {
+      "study_date": "2026-12-07",
+      "video_id": "SgkRrQ0LL1o",
+      "video_title": "(주간시황) 젠슨황 문제와 금리 문제로 시장은 울퉁불퉁한 변동성 장세 심화예상",
+      "video_date": "2026-12-06",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "GE",
+      "my_stock_ticker": "TSLA"
+    },
     {
       "study_date": "2026-12-06",
       "video_id": "RCY_nJzC-nk",
@@ -295,15 +305,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "ORCL",
       "my_stock_ticker": "IONQ"
-    },
-    {
-      "study_date": "2026-11-07",
-      "video_id": "THEMlFZF4Ss",
-      "video_title": "유가 폭등이 시장전반의 심리를 불안하게 만든다",
-      "video_date": "2026-10-24",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "PLTR",
-      "my_stock_ticker": "TSLA"
     }
   ]
 }

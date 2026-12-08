@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-07",
+  "last_date": "2026-12-08",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -31,11 +31,21 @@
     "oq9-vrZpcCc",
     "TCH7rbjjY2s",
     "RCY_nJzC-nk",
-    "SgkRrQ0LL1o"
+    "SgkRrQ0LL1o",
+    "d8FmV9qZrRU"
   ],
-  "sub_event_idx": 3,
-  "my_stock_idx": 1,
+  "sub_event_idx": 4,
+  "my_stock_idx": 2,
   "history": [
+    {
+      "study_date": "2026-12-08",
+      "video_id": "d8FmV9qZrRU",
+      "video_title": "(양자,사이버 보안) 어떠한 사이버 보안종목에 투자해야하나?",
+      "video_date": "2026-12-08",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "MU",
+      "my_stock_ticker": "IONQ"
+    },
     {
       "study_date": "2026-12-07",
       "video_id": "SgkRrQ0LL1o",
@@ -296,15 +306,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "GE",
       "my_stock_ticker": "HOOD"
-    },
-    {
-      "study_date": "2026-11-08",
-      "video_id": "evuL4Y85Tjg",
-      "video_title": "(주간시황) 개인투매 다 왔나? vs 기관자금 유입?",
-      "video_date": "2026-11-07",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "ORCL",
-      "my_stock_ticker": "IONQ"
     }
   ]
 }

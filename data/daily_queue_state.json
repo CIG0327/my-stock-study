@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-08",
+  "last_date": "2026-12-09",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -32,11 +32,21 @@
     "TCH7rbjjY2s",
     "RCY_nJzC-nk",
     "SgkRrQ0LL1o",
-    "d8FmV9qZrRU"
+    "d8FmV9qZrRU",
+    "z1qb-0s5d-c"
   ],
-  "sub_event_idx": 4,
-  "my_stock_idx": 2,
+  "sub_event_idx": 1,
+  "my_stock_idx": 3,
   "history": [
+    {
+      "study_date": "2026-12-09",
+      "video_id": "z1qb-0s5d-c",
+      "video_title": "(금리결정) 나스닥 3개월 연속 하락후 시장장세는?",
+      "video_date": "2026-12-09",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "PLTR",
+      "my_stock_ticker": "HOOD"
+    },
     {
       "study_date": "2026-12-08",
       "video_id": "d8FmV9qZrRU",
@@ -297,15 +307,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "MU",
       "my_stock_ticker": "JOBY"
-    },
-    {
-      "study_date": "2026-11-09",
-      "video_id": "EN7IlomIaDw",
-      "video_title": "(아이온큐) 수주잔고가 계속 늘어난다!!!",
-      "video_date": "2026-11-06",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "GE",
-      "my_stock_ticker": "HOOD"
     }
   ]
 }

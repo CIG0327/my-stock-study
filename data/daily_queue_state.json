@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-10",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -33,11 +33,21 @@
     "RCY_nJzC-nk",
     "SgkRrQ0LL1o",
     "d8FmV9qZrRU",
-    "z1qb-0s5d-c"
+    "z1qb-0s5d-c",
+    "FvkQockdRa4"
   ],
-  "sub_event_idx": 1,
-  "my_stock_idx": 3,
+  "sub_event_idx": 2,
+  "my_stock_idx": 4,
   "history": [
+    {
+      "study_date": "2026-12-10",
+      "video_id": "FvkQockdRa4",
+      "video_title": "(엔비디아,브로드컴) 두거인의 다음 주가 방향은?",
+      "video_date": "2026-12-10",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "ORCL",
+      "my_stock_ticker": "JOBY"
+    },
     {
       "study_date": "2026-12-09",
       "video_id": "z1qb-0s5d-c",
@@ -298,15 +308,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "PLTR",
       "my_stock_ticker": "SATL"
-    },
-    {
-      "study_date": "2026-11-10",
-      "video_id": "G-t-iTnRv1Y",
-      "video_title": "(시황분석) 아직은 눈치보며 실매수세는 안들어왔다!!!",
-      "video_date": "2026-11-06",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "MU",
-      "my_stock_ticker": "JOBY"
     }
   ]
 }

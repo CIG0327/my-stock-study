@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-10",
+  "last_date": "2026-12-11",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -34,11 +34,21 @@
     "SgkRrQ0LL1o",
     "d8FmV9qZrRU",
     "z1qb-0s5d-c",
-    "FvkQockdRa4"
+    "FvkQockdRa4",
+    "e7mtW9G6Olo"
   ],
-  "sub_event_idx": 2,
-  "my_stock_idx": 4,
+  "sub_event_idx": 3,
+  "my_stock_idx": 5,
   "history": [
+    {
+      "study_date": "2026-12-11",
+      "video_id": "e7mtW9G6Olo",
+      "video_title": "(아이온큐,실스큐) 투자논리를 정립하고 장기투자하자!!!",
+      "video_date": "2026-12-11",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "GE",
+      "my_stock_ticker": "SATL"
+    },
     {
       "study_date": "2026-12-10",
       "video_id": "FvkQockdRa4",
@@ -299,15 +309,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "ORCL",
       "my_stock_ticker": "TSLA"
-    },
-    {
-      "study_date": "2026-11-11",
-      "video_id": "K1gTcOa21Y0",
-      "video_title": "(아이온큐) 그래도 쫒아가서 담지는 말자!!!",
-      "video_date": "2026-11-10",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "PLTR",
-      "my_stock_ticker": "SATL"
     }
   ]
 }

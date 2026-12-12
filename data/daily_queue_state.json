@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-11",
+  "last_date": "2026-12-12",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -35,11 +35,21 @@
     "d8FmV9qZrRU",
     "z1qb-0s5d-c",
     "FvkQockdRa4",
-    "e7mtW9G6Olo"
+    "e7mtW9G6Olo",
+    "wE6-Y8NlfKk"
   ],
-  "sub_event_idx": 3,
-  "my_stock_idx": 5,
+  "sub_event_idx": 4,
+  "my_stock_idx": 1,
   "history": [
+    {
+      "study_date": "2026-12-12",
+      "video_id": "wE6-Y8NlfKk",
+      "video_title": "(메타,마이크론,오라클) 가장 강한 종목에 투자하자",
+      "video_date": "2026-12-12",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "MU",
+      "my_stock_ticker": "TSLA"
+    },
     {
       "study_date": "2026-12-11",
       "video_id": "e7mtW9G6Olo",
@@ -300,15 +310,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "GE",
       "my_stock_ticker": "IONQ"
-    },
-    {
-      "study_date": "2026-11-12",
-      "video_id": "zQLv6ccHQNk",
-      "video_title": "(시황분석) 엔비디아 지금이 바닥인가?",
-      "video_date": "2026-11-10",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "ORCL",
-      "my_stock_ticker": "TSLA"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-13",
+  "last_date": "2026-12-14",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -37,11 +37,21 @@
     "FvkQockdRa4",
     "e7mtW9G6Olo",
     "wE6-Y8NlfKk",
-    "lQOQhn8lLD4"
+    "lQOQhn8lLD4",
+    "wyV0xvlafAw"
   ],
-  "sub_event_idx": 1,
-  "my_stock_idx": 2,
+  "sub_event_idx": 2,
+  "my_stock_idx": 3,
   "history": [
+    {
+      "study_date": "2026-12-14",
+      "video_id": "wyV0xvlafAw",
+      "video_title": "(주간시황) 과연 반도체는 바닥을 찍고 상승중인가?",
+      "video_date": "2026-12-13",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "ORCL",
+      "my_stock_ticker": "HOOD"
+    },
     {
       "study_date": "2026-12-13",
       "video_id": "lQOQhn8lLD4",
@@ -302,15 +312,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "PLTR",
       "my_stock_ticker": "JOBY"
-    },
-    {
-      "study_date": "2026-11-14",
-      "video_id": "IlbyWmWLGnw",
-      "video_title": "(시황분석) 기술적 반등 VS 추세전환",
-      "video_date": "2026-11-09",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "MU",
-      "my_stock_ticker": "HOOD"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-14",
+  "last_date": "2026-12-15",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -38,11 +38,21 @@
     "e7mtW9G6Olo",
     "wE6-Y8NlfKk",
     "lQOQhn8lLD4",
-    "wyV0xvlafAw"
+    "wyV0xvlafAw",
+    "GYEpJ-ulcRs"
   ],
-  "sub_event_idx": 2,
-  "my_stock_idx": 3,
+  "sub_event_idx": 3,
+  "my_stock_idx": 4,
   "history": [
+    {
+      "study_date": "2026-12-15",
+      "video_id": "GYEpJ-ulcRs",
+      "video_title": "(아이온큐) 단기와 장기전략은?",
+      "video_date": "2026-12-15",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "GE",
+      "my_stock_ticker": "JOBY"
+    },
     {
       "study_date": "2026-12-14",
       "video_id": "wyV0xvlafAw",
@@ -303,15 +313,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "ORCL",
       "my_stock_ticker": "SATL"
-    },
-    {
-      "study_date": "2026-11-15",
-      "video_id": "VpVt3lIffSw",
-      "video_title": "(관심종목) 추천종목을 선별해서 매매하는 방법은?",
-      "video_date": "2026-11-08",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "PLTR",
-      "my_stock_ticker": "JOBY"
     }
   ]
 }

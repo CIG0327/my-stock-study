@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-15",
+  "last_date": "2026-12-16",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -39,11 +39,21 @@
     "wE6-Y8NlfKk",
     "lQOQhn8lLD4",
     "wyV0xvlafAw",
-    "GYEpJ-ulcRs"
+    "GYEpJ-ulcRs",
+    "UijBPkEptDI"
   ],
-  "sub_event_idx": 3,
-  "my_stock_idx": 4,
+  "sub_event_idx": 4,
+  "my_stock_idx": 5,
   "history": [
+    {
+      "study_date": "2026-12-16",
+      "video_id": "UijBPkEptDI",
+      "video_title": "(엔비디아) 지금이 기회? 아직은 기다리자?",
+      "video_date": "2026-12-16",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "MU",
+      "my_stock_ticker": "SATL"
+    },
     {
       "study_date": "2026-12-15",
       "video_id": "GYEpJ-ulcRs",
@@ -304,15 +314,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "GE",
       "my_stock_ticker": "TSLA"
-    },
-    {
-      "study_date": "2026-11-16",
-      "video_id": "KBDlLw-XoCU",
-      "video_title": "(엔비디아) 월요일 젠슨황 스캔들로 주가 폭락시 매수관점!!!",
-      "video_date": "2026-11-08",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "ORCL",
-      "my_stock_ticker": "SATL"
     }
   ]
 }

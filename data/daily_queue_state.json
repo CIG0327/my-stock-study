@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-16",
+  "last_date": "2026-12-17",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -40,11 +40,21 @@
     "lQOQhn8lLD4",
     "wyV0xvlafAw",
     "GYEpJ-ulcRs",
-    "UijBPkEptDI"
+    "UijBPkEptDI",
+    "FUqfvFPR1cc"
   ],
-  "sub_event_idx": 4,
-  "my_stock_idx": 5,
+  "sub_event_idx": 1,
+  "my_stock_idx": 1,
   "history": [
+    {
+      "study_date": "2026-12-17",
+      "video_id": "FUqfvFPR1cc",
+      "video_title": "(시황분석) 여전히 울퉁불퉁한 변동성 장세가 계속된다",
+      "video_date": "2026-12-16",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "PLTR",
+      "my_stock_ticker": "TSLA"
+    },
     {
       "study_date": "2026-12-16",
       "video_id": "UijBPkEptDI",
@@ -305,15 +315,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "MU",
       "my_stock_ticker": "IONQ"
-    },
-    {
-      "study_date": "2026-11-17",
-      "video_id": "D0oYzLQaR1c",
-      "video_title": "(엔비디아,앤트로픽) 젠슨황 돌아오면 폭등? 엔트로픽의 물량폭탄으로 하락?",
-      "video_date": "2026-11-16",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "GE",
-      "my_stock_ticker": "TSLA"
     }
   ]
 }

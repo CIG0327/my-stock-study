@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-17",
+  "last_date": "2026-12-18",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -41,11 +41,21 @@
     "wyV0xvlafAw",
     "GYEpJ-ulcRs",
     "UijBPkEptDI",
-    "FUqfvFPR1cc"
+    "FUqfvFPR1cc",
+    "WxZTdj_0hZo"
   ],
-  "sub_event_idx": 1,
-  "my_stock_idx": 1,
+  "sub_event_idx": 2,
+  "my_stock_idx": 2,
   "history": [
+    {
+      "study_date": "2026-12-18",
+      "video_id": "WxZTdj_0hZo",
+      "video_title": "(마이크론) 이번 실적 발표시 확인해야 할 사항들은?",
+      "video_date": "2026-12-17",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "ORCL",
+      "my_stock_ticker": "IONQ"
+    },
     {
       "study_date": "2026-12-17",
       "video_id": "FUqfvFPR1cc",
@@ -306,15 +316,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "PLTR",
       "my_stock_ticker": "HOOD"
-    },
-    {
-      "study_date": "2026-11-18",
-      "video_id": "2mSKquutBhs",
-      "video_title": "(13F 공시) 선수들의 매매 내역은?",
-      "video_date": "2026-11-17",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "MU",
-      "my_stock_ticker": "IONQ"
     }
   ]
 }

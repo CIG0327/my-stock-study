@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-18",
+  "last_date": "2026-12-19",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -42,11 +42,21 @@
     "GYEpJ-ulcRs",
     "UijBPkEptDI",
     "FUqfvFPR1cc",
-    "WxZTdj_0hZo"
+    "WxZTdj_0hZo",
+    "GzYwS-tvJuc"
   ],
-  "sub_event_idx": 2,
-  "my_stock_idx": 2,
+  "sub_event_idx": 3,
+  "my_stock_idx": 3,
   "history": [
+    {
+      "study_date": "2026-12-19",
+      "video_id": "GzYwS-tvJuc",
+      "video_title": "(반도체) 마이크론을 통해 반도체 전망을 알아보고 릭리더의 투자전략은?",
+      "video_date": "2026-12-18",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "GE",
+      "my_stock_ticker": "HOOD"
+    },
     {
       "study_date": "2026-12-18",
       "video_id": "WxZTdj_0hZo",
@@ -307,15 +317,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "ORCL",
       "my_stock_ticker": "JOBY"
-    },
-    {
-      "study_date": "2026-11-19",
-      "video_id": "us-Avc9p4xQ",
-      "video_title": "(엔비디아) 과연 언제 주가가 올라가나?",
-      "video_date": "2026-11-18",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "PLTR",
-      "my_stock_ticker": "HOOD"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-19",
+  "last_date": "2026-12-20",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -43,11 +43,21 @@
     "UijBPkEptDI",
     "FUqfvFPR1cc",
     "WxZTdj_0hZo",
-    "GzYwS-tvJuc"
+    "GzYwS-tvJuc",
+    "xkJQWGHbNqs"
   ],
-  "sub_event_idx": 3,
-  "my_stock_idx": 3,
+  "sub_event_idx": 4,
+  "my_stock_idx": 4,
   "history": [
+    {
+      "study_date": "2026-12-20",
+      "video_id": "xkJQWGHbNqs",
+      "video_title": "(산타랠리) 먼저 지금 장의 주도주와 지수를 비교해보자",
+      "video_date": "2026-12-19",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "MU",
+      "my_stock_ticker": "JOBY"
+    },
     {
       "study_date": "2026-12-19",
       "video_id": "GzYwS-tvJuc",
@@ -308,15 +318,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "GE",
       "my_stock_ticker": "SATL"
-    },
-    {
-      "study_date": "2026-11-20",
-      "video_id": "FDmzU5oZSUU",
-      "video_title": "(아이온큐) 주가하락의 근본원인은?",
-      "video_date": "2026-11-19",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "ORCL",
-      "my_stock_ticker": "JOBY"
     }
   ]
 }

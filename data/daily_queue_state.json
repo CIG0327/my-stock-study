@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-20",
+  "last_date": "2026-12-21",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -44,11 +44,21 @@
     "FUqfvFPR1cc",
     "WxZTdj_0hZo",
     "GzYwS-tvJuc",
-    "xkJQWGHbNqs"
+    "xkJQWGHbNqs",
+    "DJ0j1JtwoU8"
   ],
-  "sub_event_idx": 4,
-  "my_stock_idx": 4,
+  "sub_event_idx": 1,
+  "my_stock_idx": 5,
   "history": [
+    {
+      "study_date": "2026-12-21",
+      "video_id": "DJ0j1JtwoU8",
+      "video_title": "(관심종목) 회사 분석시 봐야 할 5가지 목록은?",
+      "video_date": "2026-12-20",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "PLTR",
+      "my_stock_ticker": "SATL"
+    },
     {
       "study_date": "2026-12-20",
       "video_id": "xkJQWGHbNqs",
@@ -309,15 +319,6 @@
       "mode": "신규 업로드 영상 실시간 학습",
       "sub_event_ticker": "MU",
       "my_stock_ticker": "TSLA"
-    },
-    {
-      "study_date": "2026-11-21",
-      "video_id": "PWIz1YuLiRg",
-      "video_title": "(시장전망) 과연 조정장 후의 상승 가능한가?",
-      "video_date": "2026-11-20",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "GE",
-      "my_stock_ticker": "SATL"
     }
   ]
 }

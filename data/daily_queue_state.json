@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-21",
+  "last_date": "2026-12-22",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -45,11 +45,21 @@
     "WxZTdj_0hZo",
     "GzYwS-tvJuc",
     "xkJQWGHbNqs",
-    "DJ0j1JtwoU8"
+    "DJ0j1JtwoU8",
+    "bOMw1I1uuOw"
   ],
-  "sub_event_idx": 1,
-  "my_stock_idx": 5,
+  "sub_event_idx": 2,
+  "my_stock_idx": 1,
   "history": [
+    {
+      "study_date": "2026-12-22",
+      "video_id": "bOMw1I1uuOw",
+      "video_title": "(아이온큐,실스큐) 두 종목 매매전략은 어떻게?",
+      "video_date": "2026-12-21",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "ORCL",
+      "my_stock_ticker": "TSLA"
+    },
     {
       "study_date": "2026-12-21",
       "video_id": "DJ0j1JtwoU8",
@@ -310,15 +320,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "PLTR",
       "my_stock_ticker": "IONQ"
-    },
-    {
-      "study_date": "2026-11-22",
-      "video_id": "W6YAogb0OYc",
-      "video_title": "(엔비디아) 지금 담을때 vs 관망할 때?",
-      "video_date": "2026-11-22",
-      "mode": "신규 업로드 영상 실시간 학습",
-      "sub_event_ticker": "MU",
-      "my_stock_ticker": "TSLA"
     }
   ]
 }

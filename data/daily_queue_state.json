@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -48,11 +48,21 @@
     "DJ0j1JtwoU8",
     "bOMw1I1uuOw",
     "SfbihIKeBmU",
-    "JldKrbi5dXE"
+    "JldKrbi5dXE",
+    "Lz0zaGKDlj4"
   ],
-  "sub_event_idx": 4,
-  "my_stock_idx": 3,
+  "sub_event_idx": 1,
+  "my_stock_idx": 4,
   "history": [
+    {
+      "study_date": "2026-12-25",
+      "video_id": "Lz0zaGKDlj4",
+      "video_title": "(시황분석) 산타랠리 변곡되는 날은 수요일이다!!!",
+      "video_date": "2026-12-21",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "PLTR",
+      "my_stock_ticker": "JOBY"
+    },
     {
       "study_date": "2026-12-24",
       "video_id": "JldKrbi5dXE",
@@ -313,15 +323,6 @@
       "mode": "신규 업로드 영상 실시간 학습",
       "sub_event_ticker": "MU",
       "my_stock_ticker": "SATL"
-    },
-    {
-      "study_date": "2026-11-25",
-      "video_id": "MtZX17auDTU",
-      "video_title": "(반도체) 과연 지금이 바닥인가?",
-      "video_date": "2026-11-24",
-      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
-      "sub_event_ticker": "GE",
-      "my_stock_ticker": "JOBY"
     }
   ]
 }

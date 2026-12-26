@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -49,11 +49,21 @@
     "bOMw1I1uuOw",
     "SfbihIKeBmU",
     "JldKrbi5dXE",
-    "Lz0zaGKDlj4"
+    "Lz0zaGKDlj4",
+    "CmOoglBEU_8"
   ],
-  "sub_event_idx": 1,
-  "my_stock_idx": 4,
+  "sub_event_idx": 2,
+  "my_stock_idx": 5,
   "history": [
+    {
+      "study_date": "2026-12-26",
+      "video_id": "CmOoglBEU_8",
+      "video_title": "(관심종목) 2027에 관심가져야 할 종목들은?",
+      "video_date": "2026-12-26",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "ORCL",
+      "my_stock_ticker": "SATL"
+    },
     {
       "study_date": "2026-12-25",
       "video_id": "Lz0zaGKDlj4",
@@ -314,15 +324,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "PLTR",
       "my_stock_ticker": "TSLA"
-    },
-    {
-      "study_date": "2026-11-26",
-      "video_id": "ENDKIPsHWsI",
-      "video_title": "(시황분석) 와튼교수 제레미 시갈은 \"바닥확인\" 했다고 말한다!!!",
-      "video_date": "2026-11-26",
-      "mode": "신규 업로드 영상 실시간 학습",
-      "sub_event_ticker": "MU",
-      "my_stock_ticker": "SATL"
     }
   ]
 }

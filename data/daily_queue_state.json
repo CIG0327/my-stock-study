@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-27",
+  "last_date": "2026-12-28",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -51,11 +51,21 @@
     "JldKrbi5dXE",
     "Lz0zaGKDlj4",
     "CmOoglBEU_8",
-    "Z5Yl8UaPbps"
+    "Z5Yl8UaPbps",
+    "TdHTenQooWE"
   ],
-  "sub_event_idx": 3,
-  "my_stock_idx": 1,
+  "sub_event_idx": 4,
+  "my_stock_idx": 2,
   "history": [
+    {
+      "study_date": "2026-12-28",
+      "video_id": "TdHTenQooWE",
+      "video_title": "(반도체,금) 중국수출 규제가 반도체에 미치는 영향은?",
+      "video_date": "2026-12-28",
+      "mode": "신규 업로드 영상 실시간 학습",
+      "sub_event_ticker": "MU",
+      "my_stock_ticker": "IONQ"
+    },
     {
       "study_date": "2026-12-27",
       "video_id": "Z5Yl8UaPbps",
@@ -316,15 +326,6 @@
       "mode": "신규 업로드 영상 실시간 학습",
       "sub_event_ticker": "GE",
       "my_stock_ticker": "HOOD"
-    },
-    {
-      "study_date": "2026-11-28",
-      "video_id": "oHBz_E3GvR4",
-      "video_title": "(시황분석) 단기기술적 반등일수 있지만 반도체 멀티플이 너무 저렴하다!!!",
-      "video_date": "2026-11-28",
-      "mode": "신규 업로드 영상 실시간 학습",
-      "sub_event_ticker": "ORCL",
-      "my_stock_ticker": "IONQ"
     }
   ]
 }

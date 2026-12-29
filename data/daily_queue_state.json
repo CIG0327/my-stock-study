@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -52,11 +52,21 @@
     "Lz0zaGKDlj4",
     "CmOoglBEU_8",
     "Z5Yl8UaPbps",
-    "TdHTenQooWE"
+    "TdHTenQooWE",
+    "bRlqgs0jLDw"
   ],
-  "sub_event_idx": 4,
-  "my_stock_idx": 2,
+  "sub_event_idx": 1,
+  "my_stock_idx": 3,
   "history": [
+    {
+      "study_date": "2026-12-29",
+      "video_id": "bRlqgs0jLDw",
+      "video_title": "(주간시황) S&P 기준으로 7400과 7500사이의 변곡점에 와 있다!!!",
+      "video_date": "2026-12-27",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "PLTR",
+      "my_stock_ticker": "HOOD"
+    },
     {
       "study_date": "2026-12-28",
       "video_id": "TdHTenQooWE",
@@ -317,15 +327,6 @@
       "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
       "sub_event_ticker": "MU",
       "my_stock_ticker": "JOBY"
-    },
-    {
-      "study_date": "2026-11-29",
-      "video_id": "4YE_fLnhB_k",
-      "video_title": "(관심종목) 좋은 종목들을 찿는 방법은?",
-      "video_date": "2026-11-29",
-      "mode": "신규 업로드 영상 실시간 학습",
-      "sub_event_ticker": "GE",
-      "my_stock_ticker": "HOOD"
     }
   ]
 }

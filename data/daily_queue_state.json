@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -54,11 +54,21 @@
     "Z5Yl8UaPbps",
     "TdHTenQooWE",
     "bRlqgs0jLDw",
-    "JQ3BnrvuF6A"
+    "JQ3BnrvuF6A",
+    "6xfUY2HgQnM"
   ],
-  "sub_event_idx": 2,
-  "my_stock_idx": 4,
+  "sub_event_idx": 3,
+  "my_stock_idx": 5,
   "history": [
+    {
+      "study_date": "2026-12-31",
+      "video_id": "6xfUY2HgQnM",
+      "video_title": "(시황분석) 계속된 금리인상이 주가를 끌어내린다!!!",
+      "video_date": "2026-12-29",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "GE",
+      "my_stock_ticker": "SATL"
+    },
     {
       "study_date": "2026-12-30",
       "video_id": "JQ3BnrvuF6A",
@@ -319,15 +329,6 @@
       "mode": "신규 업로드 영상 실시간 학습",
       "sub_event_ticker": "ORCL",
       "my_stock_ticker": "TSLA"
-    },
-    {
-      "study_date": "2026-12-01",
-      "video_id": "H-UOWEgCBV0",
-      "video_title": "(아이온큐) 주가가 가기 위한 외부 조건은?",
-      "video_date": "2026-12-01",
-      "mode": "신규 업로드 영상 실시간 학습",
-      "sub_event_ticker": "PLTR",
-      "my_stock_ticker": "SATL"
     }
   ]
 }

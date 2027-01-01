@@ -1,5 +1,5 @@
 {
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -55,11 +55,21 @@
     "TdHTenQooWE",
     "bRlqgs0jLDw",
     "JQ3BnrvuF6A",
-    "6xfUY2HgQnM"
+    "6xfUY2HgQnM",
+    "iszyp6h49gk"
   ],
-  "sub_event_idx": 3,
-  "my_stock_idx": 5,
+  "sub_event_idx": 4,
+  "my_stock_idx": 1,
   "history": [
+    {
+      "study_date": "2027-01-01",
+      "video_id": "iszyp6h49gk",
+      "video_title": "(마이크론,삼전닉스) 반도체 더이상 가망 없나? 아니면 27년 장의 성격이 바뀌나?",
+      "video_date": "2026-12-31",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "MU",
+      "my_stock_ticker": "TSLA"
+    },
     {
       "study_date": "2026-12-31",
       "video_id": "6xfUY2HgQnM",
@@ -320,15 +330,6 @@
       "mode": "신규 업로드 영상 실시간 학습",
       "sub_event_ticker": "GE",
       "my_stock_ticker": "IONQ"
-    },
-    {
-      "study_date": "2026-12-02",
-      "video_id": "6OMc6BcpBz4",
-      "video_title": "(마이크론) UBS컨퍼런스 콜에서 밝힌내용은?",
-      "video_date": "2026-12-02",
-      "mode": "신규 업로드 영상 실시간 학습",
-      "sub_event_ticker": "ORCL",
-      "my_stock_ticker": "TSLA"
     }
   ]
 }

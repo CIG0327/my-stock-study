@@ -1,5 +1,5 @@
 {
-  "last_date": "2027-01-01",
+  "last_date": "2027-01-02",
   "completed_video_ids": [
     "THEMlFZF4Ss",
     "evuL4Y85Tjg",
@@ -56,11 +56,21 @@
     "bRlqgs0jLDw",
     "JQ3BnrvuF6A",
     "6xfUY2HgQnM",
-    "iszyp6h49gk"
+    "iszyp6h49gk",
+    "wbHPAujChLM"
   ],
-  "sub_event_idx": 4,
-  "my_stock_idx": 1,
+  "sub_event_idx": 1,
+  "my_stock_idx": 2,
   "history": [
+    {
+      "study_date": "2027-01-02",
+      "video_id": "wbHPAujChLM",
+      "video_title": "(시황분석) 유가급등으로 10년물 급등이 주가폭락으로....",
+      "video_date": "2026-12-31",
+      "mode": "최근 미학습 영상 & 심화 커리큘럼 자동 진행",
+      "sub_event_ticker": "PLTR",
+      "my_stock_ticker": "IONQ"
+    },
     {
       "study_date": "2027-01-01",
       "video_id": "iszyp6h49gk",
@@ -321,15 +331,6 @@
       "mode": "신규 업로드 영상 실시간 학습",
       "sub_event_ticker": "MU",
       "my_stock_ticker": "HOOD"
-    },
-    {
-      "study_date": "2026-12-03",
-      "video_id": "q0v9RqNf8dw",
-      "video_title": "(네오클라우드) 네오 3사,과연 상승의 미래를 위해서 기다려야 하는 시간은?",
-      "video_date": "2026-12-03",
-      "mode": "신규 업로드 영상 실시간 학습",
-      "sub_event_ticker": "GE",
-      "my_stock_ticker": "IONQ"
     }
   ]
 }
